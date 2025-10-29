@@ -436,7 +436,8 @@ const ContactMessages = () => {
                                         <h4 className="font-semibold text-gray-900">{(selectedMessage && selectedMessage.name) ? selectedMessage.name : ''}</h4>
                                         <p className="text-gray-600">{(selectedMessage && selectedMessage.email) ? selectedMessage.email : ''}</p>
                                         <p className="text-sm text-gray-500">{(selectedMessage && selectedMessage.createdAt) ? formatDate(selectedMessage.createdAt) : ''}</p>
-                                        <p className="text-sm text-gray-500">{(selectedMessage && selectedMessage.phone) ? formatDate(selectedMessage.phone) : ''}</p>
+                                        <p className="text-sm text-gray-500">{(selectedMessage && selectedMessage.updatedAt) ? formatDate(selectedMessage.updatedAt) : ''}</p>
+                                        <p className="text-sm text-gray-500">{(selectedMessage && selectedMessage.phone) ? selectedMessage.phone : ''}</p>
                                     </div>
                                 </div>
                                 
